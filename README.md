@@ -1,8 +1,8 @@
-# 🧰 Mi Caja de Herramientas - Flutter App
+# Mi Caja de Herramientas - Flutter App
 
 App multifuncional con 8 herramientas. Desarrollada con Flutter.
 
-## 📱 Vistas incluidas
+##  Vistas incluidas
 1. **Inicio** - Menú principal con imagen de caja de herramientas
 2. **Predictor de Género** - API: api.genderize.io (azul = masculino, rosa = femenino)
 3. **Predictor de Edad** - API: api.agify.io (joven/adulto/anciano con imagen)
@@ -14,7 +14,7 @@ App multifuncional con 8 herramientas. Desarrollada con Flutter.
 
 ---
 
-## 🚀 Cómo generar el APK (Android)
+## Cómo generar el APK (Android)
 
 ### Requisitos previos
 - [Flutter SDK](https://docs.flutter.dev/get-started/install) instalado
@@ -42,9 +42,9 @@ flutter build apk --release
 
 ---
 
-## 🍎 Para iPhone (iOS)
+##  Para iPhone (iOS)
 
-> ⚠️ **Requiere obligatoriamente una Mac con Xcode** — Apple no permite compilar para iOS en Windows/Linux.
+> **Requiere obligatoriamente una Mac con Xcode** — Apple no permite compilar para iOS en Windows/Linux.
 
 ```bash
 # En Mac con Xcode instalado:
@@ -77,14 +77,14 @@ flutter_launcher_icons:
 dart run flutter_launcher_icons
 ```
 
-## 🌐 API usada para noticias WordPress
+##  API usada para noticias WordPress
 - **Blog**: WP Tavern (wptavern.com)
 - **Endpoint**: `https://wptavern.com/wp-json/wp/v2/posts?per_page=3&_embed`
 - Es un blog oficial de noticias de WordPress
 
 ---
 
-## ✏️ Personalizar datos de contacto
+##  Personalizar datos de contacto
 
 Edita `lib/screens/about_screen.dart` y cambia:
 - Tu nombre
@@ -95,7 +95,7 @@ Edita `lib/screens/about_screen.dart` y cambia:
 
 ---
 
-## 📦 Dependencias usadas
+##  Dependencias usadas
 ```yaml
 http: ^1.2.0                    # Llamadas a APIs REST
 cached_network_image: ^3.3.1    # Imágenes con caché
